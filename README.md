@@ -13,7 +13,7 @@ Step 2: Install all the required libraries
 
 `pip install -r requirements.txt`
 
-Step 1: Run
+Step 3: Run
 
 `python rectangular_waveguide_tkinter.py`
 
